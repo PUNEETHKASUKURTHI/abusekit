@@ -1,0 +1,7 @@
+name: "BOLA & Race Condition Test"
+steps:
+  - name: "Attempt unauthorized access"
+    method: "GET"
+    endpoint: "/api/v1/user/9999/wallet"
+    headers:
+      Authorization: "Bearer tampered_token_here"

@@ -1,0 +1,5 @@
+environment: "staging"
+proof_of_authorization: ""
+allowed_hosts:
+  - "localhost:8080"
+  - "api.mytestapp.com"
